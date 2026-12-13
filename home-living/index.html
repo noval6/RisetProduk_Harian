@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Riset Home Living · Top GMV TikTok Shop</title>
+<title>Riset Home Living & Pertukangan · Top GMV</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;62..125,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -72,6 +72,7 @@ td.rk{font-family:'IBM Plex Mono',monospace;color:var(--sig);font-weight:500;wid
 .tag{display:inline-block;font-size:12px;padding:2px 8px;border:1px solid var(--line);white-space:nowrap}
 .cr-p{color:var(--mute);font-size:13px;display:block;margin-top:2px}
 .tag.aff{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.band{background:var(--ink);color:var(--bg);border-bottom:0}.band .kicker{color:var(--grey)}.bandh{font-size:clamp(28px,4vw,46px);margin:0;max-width:22ch}
 .recs{list-style:none;margin:0;padding:0;counter-reset:r;border-top:3px solid var(--line)}
 .recs li{counter-increment:r;display:grid;grid-template-columns:70px minmax(0,1fr);gap:8px;padding:18px 0;border-bottom:1px solid var(--hair)}
 .recs li::before{content:counter(r);font-family:'Archivo';font-variation-settings:'wdth' 118;font-weight:800;font-size:40px;line-height:1;color:var(--ink)}
@@ -192,11 +193,64 @@ footer p{margin:0 0 6px;max-width:80ch}
     </ol>
   </div>
 </section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="kicker"><b>Tambahan</b><span>Khusus pertukangan · bahan bangunan &amp; alat pertukangan</span></p>
+    <h2 class="disp bandh">Pertukangan: wallpaper &amp; panel dinding pegang setengah GMV</h2>
+  </div>
+</section>
+
+<section>
+  <div class="wrap sec">
+    <h2>Ringkasan pertukangan</h2>
+    <div>
+      <div class="kpis">
+        <div class="kpi"><div class="v">Rp31,2 M</div><div class="l">GMV top 30, 30 hari</div></div>
+        <div class="kpi"><div class="v">59%</div><div class="l">Dari video</div></div>
+        <div class="kpi"><div class="v">Rp2,65 M</div><div class="l">Produk #1 (cat AILI)</div></div>
+        <div class="kpi"><div class="v">Rp668 jt</div><div class="l">Batas masuk top 30</div></div>
+      </div>
+      <ol class="finds">
+        <li><div><h3>Wallpaper &amp; panel dinding juara</h3><p>16 dari 30 produk, sekitar 50% GMV. Harganya Rp23–140rb dan komisinya mayoritas 8–10%.</p></div></li>
+        <li><div><h3>Beda dengan home living: video menang</h3><p>59% GMV dari video, live 39%. Lebih cocok untuk akun konten video Marcoput.</p></div></li>
+        <li><div><h3>Alat listrik laku, komisi lebih kecil</h3><p>Bor, impact dan gerinda baterai (SOARFLY, Z Corolla, MKODL) 6 produk di top 30, komisinya 5–7% dan banyak terjual lewat live.</p></div></li>
+        <li><div><h3>Kandidat kuat (komisi ≥5%, growth naik)</h3><p>Sealant SILKABUILD #2 (8%, +62%), wallpaper Paus Biru #7 (10%, +102%), karpet vinyl #11 (10%, +30%), impact 21V #23 (6%, +151%), gerinda MKODL #30 (7%, +39%).</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap sec">
+    <h2>Top 30 produk pertukangan</h2>
+    <div>
+      <div class="scroll"><table>
+        <thead><tr><th>#</th><th>Produk</th><th class="r">Harga</th><th class="r">GMV 30hr</th><th class="r">Growth</th><th class="r">Komisi</th></tr></thead>
+        <tbody id="tprod"></tbody>
+      </table></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap sec">
+    <h2>Top 5 creator pertukangan</h2>
+    <div>
+      <p class="lead wide">Akun Mandiri (bukan seller). Dua teratas jualan wallpaper &amp; panel WPC, sisanya spesialis perkakas listrik dan cat.</p>
+      <div class="scroll"><table>
+        <thead><tr><th>#</th><th>Creator</th><th class="r hide-m">Followers</th><th class="r">GMV 30hr</th><th class="r hide-m">Growth</th><th>Fokus produk</th></tr></thead>
+        <tbody id="tcrea"></tbody>
+      </table></div>
+      <p class="note">Kategori: Perbaikan Rumah › Perlengkapan Bangunan, plus Alat &amp; Perangkat Keras (perkakas, alat listrik, perangkat keras, alat ukur, solder, pompa &amp; pipa). Peralatan kebun/sprayer tidak ikut.</p>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Sumber: Kalodata, 30 hari (10 November – 9 Desember 2026), kategori Perlengkapan Rumah, Furnitur, Perbaikan Rumah, dan Peralatan Rumah Tangga. Ranking GMV gabungan. GMV = omzet produk di TikTok Shop, bukan pendapatan affiliate. Creator difilter tipe akun "Mandiri" (non-seller).</p>
+    <p>Sumber: Kalodata, 30 hari (10 November – 9 Desember 2026), kategori Perlengkapan Rumah, Furnitur, Perbaikan Rumah, dan Peralatan Rumah Tangga; bagian pertukangan dari Perlengkapan Bangunan serta Alat &amp; Perangkat Keras. Ranking GMV. GMV = omzet produk di TikTok Shop, bukan pendapatan affiliate. Creator difilter tipe akun "Mandiri" (non-seller).</p>
     <p>Disusun oleh Naufal · Affiliate Analyst, Marcoput</p>
   </div>
 </footer>
@@ -214,6 +268,11 @@ footer p{margin:0 0 6px;max-width:80ch}
   document.getElementById('prod').innerHTML=prod.map(p=>`<tr><td class="rk">${p[0]}</td><td><a href="${L(p[1])}" target="_blank" rel="noopener">${esc(p[2])}</a><span class="cr-p">${esc(p[7])}</span></td><td class="r num">${p[3]}</td><td class="r num">${p[4]}</td><td class="r num">${g(p[5])}</td><td class="r num">${p[6]}</td></tr>`).join('');
   const cr=[["clerishwijaya", "1,4 jt", "Rp19,52 M", "-5%", "Kasur Inthebox", "1731286968529029061"], ["rizky.chikay", "2,1 jt", "Rp9,12 M", "+37%", "TV Xiaomi, mesin cuci ARIOZ", "1729916104977450521"], ["sirkelrumah", "160,1 rb", "Rp6,94 M", "+41%", "AC Sharp, AQUA, TCL", "1737586310313379051"], ["miss_deaaa", "75,9 rb", "Rp5,08 M", "+9%", "TV COOCAA, Samsung", "1730355406811923572"], ["sehati.online", "79,1 rb", "Rp4,59 M", "-55%", "TV COOCAA, Xiaomi", "1732362475099554932"], ["sebastianadi", "349,1 rb", "Rp4,53 M", "+81%", "Kasur Inthebox", "1731286968529029061"], ["nisafauziah910", "773,3 rb", "Rp4,33 M", "+56%", "Kipas Shishu, mesin cuci Sanken", "1737475637062042804"], ["mimiinces97", "101,6 rb", "Rp4,10 M", "+8%", "Mesin cuci Sanken", "1738521251306112507"], ["eleanorstoree", "302,3 rb", "Rp4,07 M", "+39%", "Rice cooker Sharp", "1735004440684693155"], ["jajaka.bdg", "506,1 rb", "Rp3,97 M", "+29%", "AC TCL, AQUA, Sharp", "1730264949817181243"]];
   document.getElementById('crea').innerHTML=cr.map((c,i)=>`<tr><td class="rk">${i+1}</td><td><a href="https://www.tiktok.com/@${c[0]}" target="_blank" rel="noopener">@${esc(c[0])}</a></td><td class="r num hide-m">${c[1]}</td><td class="r num">${c[2]}</td><td class="r num hide-m"><span class="${c[3][0]=='-'?'down':'up'}">${c[3]}</span></td><td><a href="${L(c[5])}" target="_blank" rel="noopener">${esc(c[4])}</a></td></tr>`).join('');
+
+  const tq=[[1, "1729996037733386475", "Cat Tembok AILI Paint Interior 25KG Anti Mengapur", "Bahan bangunan", "Rp283rb", "Rp2,65 M", 7.8, "8%"], [2, "1733934475515036937", "Silicone Sealant Sosis SILKABUILD GM Netral (Beli 2 Gratis 1 Corong)", "Perangkat keras", "Rp33rb", "Rp1,89 M", 62.4, "8%"], [3, "1731073764094281204", "SOARFLY 20V Mesin Bor Baterai Lithium Cordless", "Alat listrik", "Rp265rb", "Rp1,57 M", -15.3, "5%"], [4, "1735818193671784196", "Wallpaper Sticker Wall Panel PVC Foam Motif Kayu 60x", "Bahan bangunan", "Rp141rb", "Rp1,39 M", -4.5, "8%"], [5, "1729647541384153972", "Wallpaper Dinding Vinyl Marble Paket Hemat 20 pcs", "Bahan bangunan", "Rp91rb", "Rp1,34 M", -17.6, "8%"], [6, "1735028263050971017", "SOARFLY Mesin Cuci Bertekanan Tinggi (jet cleaner)", "Alat listrik", "Rp591rb", "Rp1,23 M", 18.8, "5%"], [7, "1729751288062117807", "Paus Biru Wallpaper Dinding Vinyl Marble Foam Roll", "Bahan bangunan", "Rp114rb", "Rp1,17 M", 101.5, "10%"], [8, "1731460245220525507", "Wood Panel WPC 2.9 m x 30 cm", "Bahan bangunan", "Rp81rb", "Rp1,17 M", 10.0, "10%"], [9, "1731434286159923054", "Mieia 998V Mesin Cuci Mobil Portable Jet Cleaner", "Alat listrik", "Rp136rb", "Rp1,15 M", -32.5, "6%"], [10, "1729669150821944010", "Handle Set Pintu Tanggung 20cm", "Perangkat keras", "Rp59rb", "Rp1,15 M", 16.6, "8%"], [11, "1732407749733746517", "Karpet Lantai Roll Vinyl 3 m x 60 cm", "Bahan bangunan", "Rp57rb", "Rp1,12 M", 30.3, "10%"], [12, "1735128670166222293", "Panel Dinding WPC Premium Motif Kayu 3D (10 pcs)", "Bahan bangunan", "Rp668rb", "Rp1,07 M", -20.4, "-"], [13, "1731071837057746208", "WPC Panel Dinding Motif Kayu 2.9 m (1 kotak 10 pcs)", "Bahan bangunan", "Rp796rb", "Rp1,04 M", 433.9, "10%"], [14, "1735750152919352922", "Z COROLLA Bor Tanpa Kabel Multifungsi", "Alat listrik", "Rp188rb", "Rp996 jt", -70.5, "6%"], [15, "1731479251517933293", "Granit Wallpaper Dinding 30x60 cm (20 pcs)", "Bahan bangunan", "Rp111rb", "Rp945 jt", 39.7, "10%"], [16, "1731034515552830752", "WPC Wallpanel / Wallboard Aesthetic", "Bahan bangunan", "Rp76rb", "Rp945 jt", 4.0, "10%"], [17, "1731126809139578144", "WPC Wall Panel Dekorasi Dinding 2.9 m", "Bahan bangunan", "Rp67rb", "Rp927 jt", 2.6, "10%"], [18, "1732295359035508384", "JieLiDa Wallpaper Dinding Vinyl Marble", "Bahan bangunan", "Rp100rb", "Rp851 jt", -11.2, "8%"], [19, "1734429130042410351", "ALPHA WPC Wall Panel PVC 3 m (1 dus)", "Bahan bangunan", "Rp698rb", "Rp801 jt", -18.1, "1%"], [20, "1730309587600311481", "MUSIKO Tangga Lipat Anti Slip", "Bahan bangunan", "Rp287rb", "Rp768 jt", 12.4, "5%"], [21, "1731457170164253828", "Nippon Paint Q-Luc Gold 4.5 kg", "Bahan bangunan", "Rp128rb", "Rp757 jt", 8.4, "7%"], [22, "1733431991611131380", "SOARFLY 36V Mesin Bor Baterai", "Alat listrik", "Rp274rb", "Rp753 jt", 17.2, "5%"], [23, "1731142323855197592", "Impact Pembuka Baut 21V Baterai", "Alat listrik", "Rp264rb", "Rp733 jt", 151.0, "6%"], [24, "1729836943151564527", "Wallpaper Dinding Kamar Tidur", "Bahan bangunan", "Rp23rb", "Rp718 jt", -18.5, "10%"], [25, "1736888568393533154", "Wallpaper Sticker Wall Panel 60x280 cm", "Bahan bangunan", "Rp130rb", "Rp709 jt", 101.1, "8%"], [26, "1732892652711872115", "Donmi Wallpaper Dinding Linen Roll", "Bahan bangunan", "Rp88rb", "Rp700 jt", -12.8, "-"], [27, "1736346264357995533", "Wallpaper Dinding Vinyl Marble Roll 1.2 m", "Bahan bangunan", "Rp98rb", "Rp695 jt", -17.0, "8%"], [28, "1732368368162604532", "SOARFLY Kunci Impact Wrench Baterai", "Alat listrik", "Rp354rb", "Rp670 jt", 42.9, "5%"], [29, "1729449993262959442", "EDEN Pintu Kamar Mandi UPVC Kaca", "Bahan bangunan", "Rp957rb", "Rp669 jt", -21.9, "1%"], [30, "1736418620982593032", "MKODL Mesin Gerinda Sudut", "Alat listrik", "Rp176rb", "Rp668 jt", 38.7, "7%"]];
+  document.getElementById('tprod').innerHTML=tq.map(p=>`<tr><td class="rk">${p[0]}</td><td><a href="${L(p[1])}" target="_blank" rel="noopener">${esc(p[2])}</a><span class="cr-p">${esc(p[3])}</span></td><td class="r num">${p[4]}</td><td class="r num">${p[5]}</td><td class="r num">${g(p[6])}</td><td class="r num">${p[7]}</td></tr>`).join('');
+  const tc=[["nani_1710", "478,5 rb", "Rp2,06 M", "0%", "Wallpaper & panel WPC", "1737019312238790316"], ["amiracomel81", "546,5 rb", "Rp1,80 M", "+16%", "Wallpaper & panel WPC", "1732282259883788117"], ["mj_tech__", "134,5 rb", "Rp1,24 M", "+31%", "Perkakas listrik (bor, gerinda)", "1729736233533999472"], ["krswnrt", "79,6 rb", "Rp1,23 M", "-17%", "Bor & impact baterai", "1735750152919352922"], ["mamabiankalan", "16,9 rb", "Rp1,02 M", "-12%", "Cat & perangkat keras", "1732066815597118727"]];
+  document.getElementById('tcrea').innerHTML=tc.map((c,i)=>`<tr><td class="rk">${i+1}</td><td><a href="https://www.tiktok.com/@${c[0]}" target="_blank" rel="noopener">@${esc(c[0])}</a></td><td class="r num hide-m">${c[1]}</td><td class="r num">${c[2]}</td><td class="r num hide-m"><span class="${c[3][0]=='-'?'down':'up'}">${c[3]}</span></td><td><a href="${L(c[5])}" target="_blank" rel="noopener">${esc(c[4])}</a></td></tr>`).join('');
 }
 </script>
 </body>
